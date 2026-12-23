@@ -1,0 +1,6 @@
+{
+  "name": "Learn to Lead",
+  "description": "Free of charge and non-profit. Learn to Lead helps students in Baku build public speaking, critical thinking and leadership, and prepare for olympiads, exams and university applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
